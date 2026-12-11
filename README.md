@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Thejashree 👋
 
-<!--
-**Thejashree-7/Thejashree-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BE Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Web Development and Cybersecurity
+
+### 🚀 My Projects
+- 🛡️ [CyberShield – Cyber Crime Awareness Website](https://thejashree-7.github.io/CyberShield/)
+
+### 🛠️ Skills & Technologies
+- HTML
+- CSS
+- JavaScript
+- Java
+- Git & GitHub
+
+### 🎯 My Goals
+- Build real-world projects
+- Improve my programming skills
+- Explore software development opportunities
+- Grow as a Computer Science Engineer
+
+---
+*Learning, building, and improving every day.*
